@@ -136,4 +136,80 @@ Output:
 <class 'bool'>
 <class 'NoneType'>
 
+Part 2: Operators. Aap Day 1 mein inhe pehle dekh chuke ho, isliye ye revision + naya, line by line.
+
+Operator ek symbol hai jo values par koi kaam karta hai. Jin values par kaam hota hai unhe operands kehte hain. Jaise 10 + 3 mein + operator hai aur 10, 3 operands hain.
+
+Operators ke 4 type hain: Arithmetic, Comparison, Assignment, Logical.
+
+1. Arithmetic Operators (calculation)
+python
+a, b = 10, 3
+
+Ye ek line mein do variables ban gaye: a = 10 aur b = 3.
+
+python
+print(a + b)    # 13      jodna
+print(a - b)    # 7       ghatana
+print(a * b)    # 30      guna
+print(a / b)    # 3.3333333333333335   divide
+print(a % b)    # 1       remainder (bacha hua)
+print(a ** b)   # 1000    power (10 ki power 3)
+
+Samjho:
+
+/ ka jawab hamesha float aata hai. 10 / 2 bhi 5.0 dega, 5 nahi.
+% division ke baad bacha hua hissa batata hai. 10 mein 3 teen baar jata hai (9), bachta 1. Isliye 10 % 3 = 1.
+** power hai. 2 ** 3 matlab 2 × 2 × 2 = 8.
+Bonus: // poora hissa deta hai bina decimal ke. 10 // 3 = 3. (Ye lecture mein nahi, par aapke document mein hai.)
+
+Kaam kahan aata hai: % se pata chalta hai number even hai ya odd. n % 2 == 0 ho to even.
+
+2. Comparison Operators (tulna)
+
+Inka jawab hamesha True ya False hota hai.
+
+python
+a, b = 10, 3
+print(a == b)   # False   barabar hai?
+print(a != b)   # True    barabar nahi hai?
+print(a > b)    # True    bada hai?
+print(a < b)    # False   chhota hai?
+print(a >= b)   # True    bada ya barabar?
+print(a <= b)   # False   chhota ya barabar?
+
+Sabse bada dhyan: = aur == alag hain.
+
+= ka matlab: value daalo (a = 10)
+== ka matlab: kya ye barabar hai? (a == 10)
+
+Beginners yahin sabse zyada galti karte hain.
+
+3. Assignment Operators (variable update karne ke shortcut)
+python
+num = 10
+num += 5      # num = num + 5     → 15
+print(num)
+num *= 2      # num = num * 2     → 30
+print(num)
+num -= 10     # num = num - 10    → 20
+print(num)
+num **= 2     # num = num ** 2    → 400
+print(num)
+
+Har line mein Python pehle num ki abhi wali value leta hai, usme kaam karta hai, aur nayi value wapas num mein rakh deta hai. Isliye har step ke baad num badalta jata hai.
+
+Output: 15, 30, 20, 400.
+
+4. Logical Operators (conditions jodna)
+Operator	Kab True
+and	dono conditions True ho
+or	kam se kam ek True ho
+not	ulta kar deta hai
+python
+a, b = True, False
+print(a and b)             # False
+print(a or b)              # True
+print(not a)               # False
+print((5 > 3) and (2 > 1)) # True
 
