@@ -50,7 +50,10 @@ print(name)
 print(age)
 print(price)
 
-Output: Shradha, 23, 25.99 (ek ke neeche ek).
+Output: 
+Sagar,
+23, 
+25.99 
 
 Dhyan do: print(name) mein quotes nahi hain, kyunki hume dabbe ke andar ki value chahiye. Agar print("name") likhte to bas text name print hota.
 
@@ -89,7 +92,7 @@ NoneType	khaali, koi value nahi	x = None
 Type check karne ke liye type():
 
 python
-age = 23
+age = 22
 print(type(age))
 
 Output: <class 'int'>
@@ -105,15 +108,32 @@ my_name = "Sagar"
 my_age = 22
 my_height = 5.8
 is_student = True
+none = None
 
 print(my_name)
 print(my_age)
 print(my_height)
 print(is_student)
+print(none)
 
 print(type(my_name))
 print(type(my_age))
 print(type(my_height))
 print(type(is_student))
+print(type(None))
 
-Output
+Output:
+Sagar
+22
+5.8
+True
+None
+
+Output:
+<class 'str'>
+<class 'int'>
+<class 'float'>
+<class 'bool'>
+<class 'NoneType'>
+
+
