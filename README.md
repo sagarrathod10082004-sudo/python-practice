@@ -309,4 +309,50 @@ str(100) + "%" → 100%, kyunki 100 text ban gaya, to uske saath "%" text jud sa
 
 Ab jo aapne seekha, wo asli kaam input() mein aata hai. Isi wajah se aapko pehle error aaya tha.
 
+Step 3: input()
+python
+name = input("Enter your name: ")
+print("Hello,", name)
+
+Line by line:
+
+input("Enter your name: ") screen par ye sawal dikhata hai aur user ke type karne ka intezaar karta hai.
+User jo type karta hai (jaise Aman) wo name variable mein chala jata hai.
+print("Hello,", name) se Hello, Aman aata hai.
+
+Sabse zaroori baat: input() hamesha text (string) deta hai.
+
+python
+x = input("Enter a number: ")
+print(type(x))
+
+Aap 10 type karo, tab bhi <class 'str'> aayega. Python ke liye wo "10" text hai. Isliye jab number chahiye, casting lagate hain:
+
+python
+age = int(input("Enter your age: "))
+print("Next year you will be", age + 1)
+
+Yahan input() pehle text deta hai, aur int() use turant number bana deta hai. Isliye age + 1 chal jata hai.
+
+Decimal chahiye to float():
+
+python
+price = float(input("Enter the price: "))
+print("Price with 10% tax:", price * 1.1)
+
+Agar 50 daalo to 55.00000000000001 aayega. Ye float ki normal choti si galti hai. round(price * 1.1, 2) se 2 decimal tak dikhega.
+
+Yaad rakhne ka formula
+Kya chahiye	Kaise likho
+Text (naam, city)	input("...")
+Poora number	int(input("..."))
+Decimal number	float(input("..."))
+Ab Lecture 1 ke practice sawal
+
+Ab aap ye sab kar sakte ho. Ek-ek karke try karo:
+
+Q1. Do numbers input lo aur unka sum print karo.
+Q2. Square ki side input lo (float) aur area print karo.
+Q3. Do float numbers input lo aur average print karo. (Aapne ye pehle kiya, ab sahi tarah se likhna.)
+Q4. Do integers a aur b input lo. Print karo True agar a >= b, warna False.
 
